@@ -1,17 +1,16 @@
 {
-  "name": "tutorial",
-  "version": "1.0.0",
-  "description": "",
-  "main": "1-intro.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "dependencies": {
-    "bootstrap": "^5.3.8",
-    "lodash": "^4.17.23"
-  }
+	"name": "tutorial",
+	"version": "1.0.0",
+	"description": "",
+	"main": "1-intro.js",
+	"scripts": {
+		"start": "nodemon app.js"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "commonjs",
+	"devDependencies": {
+		"nodemon": "^3.1.11"
+	}
 }
